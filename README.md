@@ -32,15 +32,15 @@ project was built for educational purposes only.
 
 1. Clone the repository:
 
-git clone https://github.com/shayzle/popeye-docker.git
+    git clone https://github.com/shayzle/popeye-docker.git
 
 2. Navigate into the project folder:
 
-cd popeye-docker
+    cd popeye-docker
 
 3. Start the containers:
 
-docker-compose up
+    docker-compose up
 
 ---
 
