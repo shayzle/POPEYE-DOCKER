@@ -1,4 +1,4 @@
-# popeye-docker
+# Popeye Docker : Epitech Project
 
 A Docker configuration project built as part of my studies at Web@cadémie by Epitech.
 
